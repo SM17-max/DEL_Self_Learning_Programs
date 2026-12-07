@@ -1,0 +1,9 @@
+model,params,train time (s),time / epoch (s),best val acc,test acc
+SimpleRNN (masked),643137,17.9879,5.996,0.6125,0.621
+LSTM (NO mask),652449,19.9909,6.6636,0.7425,0.7186
+LSTM (masked),652449,29.7506,9.9169,0.8125,0.7944
+GRU (masked),649441,21.8578,7.2859,0.7817,0.7624
+Stacked LSTM x2 (masked),660769,32.1969,10.7323,0.7775,0.7492
+Bidirectional LSTM (masked),664897,42.6754,14.2251,0.7967,0.8034
+Bidirectional GRU (masked),658881,37.2486,12.4162,0.77,0.7824
+Stacked Bidirectional LSTM x2 (masked),689729,47.3251,15.775,0.78,0.7662
