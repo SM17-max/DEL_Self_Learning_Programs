@@ -1,0 +1,2 @@
+hidden units,parameters,epochs,best val acc,test acc,gradient check passed
+64,5642,60,0.9629629629629629,0.9066666666666666,True
