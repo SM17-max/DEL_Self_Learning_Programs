@@ -1,0 +1,7 @@
+model,params,epochs,train time (s),val acc,test acc noise=0.0,test acc noise=0.1,test acc noise=0.2,test acc noise=0.3,drop at 20% noise
+Baseline: mean-pooled embedding,3857028,4,66.4,0.9142,0.9124,0.9078,0.9032,0.8947,0.0092
+"Word CNN, single kernel k=3 (512 filters)",4103300,3,172.8,0.9078,0.9142,0.9068,0.903,0.897,0.0112
+"Word CNN, multi-kernel k=2,3,4,5",4136068,3,152.9,0.9066,0.9133,0.9064,0.9016,0.895,0.0117
+Char CNN only,203716,6,615.8,0.8442,0.848,0.8403,0.8324,0.8276,0.0157
+Extension: char-word concat fusion,4503492,3,224.6,0.909,0.9116,0.9043,0.9005,0.8912,0.0111
+Extension: char-word GATED fusion (full),4602052,4,299.7,0.9092,0.9128,0.9066,0.8995,0.8918,0.0133

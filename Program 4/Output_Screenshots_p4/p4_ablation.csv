@@ -1,0 +1,7 @@
+configuration,params,clean acc,Δ clean vs full,20%-noise acc,Δ noisy vs full
+Full model (word CNN + char CNN + gate),4602052,0.9128,0.0,0.8995,0.0
+- gate (plain concatenation),4503492,0.9116,-0.0012,0.9005,0.001
+- char branch (word CNN only),4136068,0.9133,0.0005,0.9016,0.0021
+- word branch (char CNN only),203716,0.848,-0.0648,0.8324,-0.0671
+- multiple kernels (single k=3),4103300,0.9142,0.0014,0.903,0.0035
+- convolutions (mean-pooled baseline),3857028,0.9124,-0.0004,0.9032,0.0037
