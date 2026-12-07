@@ -1,0 +1,4 @@
+variant,batch size,learning rate,updates/epoch,total updates,time (s),final loss,train acc,val acc
+Batch GD (B=1000),1000,0.1,1,30,0.52,0.8801,0.734,0.68
+Stochastic GD (B=1),1,0.005,1000,30000,2.55,0.2156,0.937,0.778
+Mini-batch GD (B=32),32,0.05,32,960,0.52,0.3851,0.872,0.76

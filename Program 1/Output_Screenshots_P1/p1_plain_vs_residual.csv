@@ -1,0 +1,5 @@
+model,params,initial loss,first-layer grad norm @init,final train loss,train acc,val acc,test acc,time (s)
+"Plain MLP, 5 hidden layers",168586,2.5217,4.4038,0.1839,0.9291,0.8537,0.8477,30.7814
+"Residual MLP, 5 hidden layers",168586,2.6953,4.9752,0.1748,0.9323,0.854,0.8445,31.8899
+"Plain MLP, 21 hidden layers",434826,2.3614,3.5871,0.3707,0.8766,0.845,0.8342,79.4966
+"Residual MLP, 21 hidden layers",434826,2.5737,3.819,0.2095,0.9178,0.8537,0.8472,71.1157
